@@ -5,16 +5,16 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/check.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/jactionlint@v2.5.0'
+        - 'jdx/jactionlint@v2.7.1'
         - 'swatinem/rust-cache@v2.9.3'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/deploy.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
         - 'swatinem/rust-cache@v2.9.3'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -48,9 +48,9 @@ dependencies:
         commit: 'sha1-2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/jactionlint@v2.5.0':
-        ref: 'v2.5.0'
-        commit: 'sha1-9e87e8f34edfc00b849a27807e26eff9d00b936d'
+    'jdx/jactionlint@v2.7.1':
+        ref: 'v2.7.1'
+        commit: 'sha1-78d575f30adb2ba976bff105df28d1c152f2b14e'
         owner_id: 216188
         repo_id: 1404951382
         uses:
@@ -60,8 +60,8 @@ dependencies:
         commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
-    'voidzero-dev/setup-vp@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-cab1ab9eaff52d4857875f4f2c016e36af8f2c76'
+    'voidzero-dev/setup-vp@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-12ac3887d08942687c0a9b09c59b320aacd7bf11'
         owner_id: 149750581
         repo_id: 1133264797
